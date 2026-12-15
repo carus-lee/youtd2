@@ -131,12 +131,14 @@ text = "SETTINGS_LANGUAGE"
 layout_mode = 2
 size_flags_horizontal = 0
 selected = 0
-item_count = 3
+item_count = 4
 popup/item_0/text = "English"
 popup/item_1/text = "中文"
 popup/item_1/id = 1
 popup/item_2/text = "Italiana"
 popup/item_2/id = 2
+popup/item_3/text = "한국어"
+popup/item_3/id = 3
 
 [node name="InterfaceSizeLabel" type="Label" parent="MarginContainer/VBoxContainer/ScrollContainer/MarginContainer/VBoxContainer/SectionDisplay/VBoxContainer"]
 layout_mode = 2

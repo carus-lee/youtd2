@@ -268,6 +268,7 @@ layout_mode = 2
 tooltip_text = "HUD_TOOLTIP_TOWER_STASH"
 button_group = ExtResource("7_8m5sl")
 shortcut = SubResource("Shortcut_ejtke")
+shortcut_in_tooltip = false
 _menu = NodePath("../../../MarginContainer2/HBoxContainer/TowerStashMenu")
 
 [node name="ItemStashButton" parent="MarginContainer7/MarginContainer/VBoxContainer" node_paths=PackedStringArray("_menu") instance=ExtResource("7_2qbjb")]
@@ -275,6 +276,7 @@ layout_mode = 2
 tooltip_text = "HUD_TOOLTIP_ITEM_STASH"
 button_group = ExtResource("7_8m5sl")
 shortcut = SubResource("Shortcut_ree63")
+shortcut_in_tooltip = false
 icon = ExtResource("12_vixmf")
 _menu = NodePath("../../../MarginContainer2/HBoxContainer/ItemStashMenu")
 

@@ -4,24 +4,28 @@ enum enm {
 	ENGLISH,
 	CHINESE,
 	ITALIAN,
+	KOREAN,
 }
 
 static var language_map: Dictionary = {
 	Language.enm.ENGLISH: "en",
 	Language.enm.CHINESE: "zh",
 	Language.enm.ITALIAN: "it",
+	Language.enm.KOREAN: "ko",
 }
 
 static var language_option_map: Dictionary = {
 	Language.enm.ENGLISH: 0,
 	Language.enm.CHINESE: 1,
 	Language.enm.ITALIAN: 2,
+	Language.enm.KOREAN: 3,
 }
 
 static var language_option_locale_map: Dictionary = {
 	0:"en",
 	1:"zh",
 	2:"it",
+	3:"ko",
 }
 
 static var default_language: String = "en"

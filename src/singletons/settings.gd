@@ -134,9 +134,12 @@ func load_language_setting():
 	TranslationServer.set_locale(selected_language)
 	
 	var chinese_locale: String = Language.get_locale_from_enum(Language.enm.CHINESE)
+	var korean_locale: String = Language.get_locale_from_enum(Language.enm.KOREAN)
 	var font_for_selected_language: Font
 	if selected_language == chinese_locale:
 		font_for_selected_language = Preloads.noto_sans_chinese_font
+	elif selected_language == korean_locale:
+		font_for_selected_language = Preloads.noto_sans_korean_font
 	else:
 		font_for_selected_language = Preloads.friz_font
 	
